@@ -1,0 +1,13 @@
+{
+  "name": "studyp",
+  "version": "1.0.0",
+  "description": "AI-Powered Gamified Study Planner",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "start:backend": "cd backend && node server.js"
+  },
+  "keywords": ["study", "ai", "mern", "gamification"],
+  "author": "StudyP"
+}
